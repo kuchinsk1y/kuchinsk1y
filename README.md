@@ -74,8 +74,7 @@ const tymur = {
   <img src="https://img.shields.io/badge/TanStack_Query-1e293b?style=flat-square&logo=reactquery&logoColor=FF4154" />
   <img src="https://img.shields.io/badge/Vercel-1e293b?style=flat-square&logo=vercel&logoColor=white" />
   &nbsp;·&nbsp;
-  <a href="https://www.strikeshopaction.org.ua/"><b>Live site ↗</b></a>&nbsp;
-  <a href="https://github.com/kuchinsk1y/airsoft-management-system"><b>Source ↗</b></a>
+  <a href="https://www.strikeshopaction.org.ua/"><b>Live site ↗</b></a>
 </p>
  
 <br />
